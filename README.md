@@ -81,3 +81,7 @@ Caso 003 jugable tras cierre de 001 y 002. Guardado por código de investigador.
 
 ## V7.1 — GitHub Pages
 El proyecto incluye las imágenes originales y los dos medios. Copiar el contenido a la raíz del repositorio, incluido .nojekyll. En Inicio, Exportar partidas descarga todos los perfiles y expedientes 001–003 guardados. Importar reemplaza las partidas locales tras confirmación y descarga de una copia previa. No subir el JSON al repositorio. El guardado usa localStorage: no hay sincronización entre dispositivos ni autenticación remota. Mantener la misma URL y navegador. El repositorio público contiene datos narrativos y soluciones; no publicar datos personales ni claves.
+
+
+## V8 — El precio del silencio
+Expediente 004 tras cierre de 003. 20 evidencias, 6 entrevistados, 4 solicitudes, 4 llamadas, laboratorio, informe y evaluación. Guardado independiente incluido en respaldo. No incluye nuevos retratos o clips; trabajo de campo documental. Conservar assets y casos anteriores.

@@ -32,3 +32,6 @@ body{background:radial-gradient(ellipse at 82% 4%,#32202366,transparent 46%),#09
 /* V7: expediente Nexo, distinto al escenario de Magnolia. */
 .c3-hero{background:radial-gradient(ellipse at 85% 20%,#4b2426 0%,transparent 52%),repeating-linear-gradient(135deg,transparent 0 23px,#ffffff05 24px 25px),#151316;min-height:290px;border:1px solid #674146}.c3-hero .copy{max-width:850px}.c3-hero h1{letter-spacing:-.035em}.c3-hero .tag{color:#e4b3af}
 .backup-actions{display:flex;gap:8px;flex-wrap:wrap}.backup-actions button{flex:1;min-width:125px;font-size:.86rem}.asset-fallback{display:inline-flex;align-items:center;justify-content:center;background:#2c292d;color:#d5c0a1;font-size:1.2rem;min-width:40px;min-height:48px;object-fit:contain}
+
+/* V8: archivo de custodia */
+.c4-hero{min-height:310px;background:radial-gradient(ellipse at 85% 20%,#4b2529,transparent 55%),repeating-linear-gradient(135deg,#ffffff04 0 1px,transparent 1px 30px),#151316;border:1px solid #634047}.v8-case{background:linear-gradient(130deg,#301d23,#171517)}
