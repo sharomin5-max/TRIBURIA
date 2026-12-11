@@ -1,0 +1,4 @@
+TRIBURIA_partidas*.json
+*.bak
+.DS_Store
+Thumbs.db
