@@ -95,3 +95,6 @@ Cinco expedientes disponibles por orden de cierre. HSP-05 aborda presupuesto, de
 
 ## V11 — Archivo sonoro
 22 llamadas y 7 lecturas de testimonios en MP3 con voz sintética. Sin nuevas evidencias ni cambios de guardado. Se corrige un chat del caso 004 que reproducía información del 003.
+
+## V12 — Cierre de temporada
+Archivo final accesible desde Expedientes tras presentar los cinco informes, o desde el informe 005. Síntesis de los hallazgos, métricas por expediente, seis situaciones de aplicación con retroalimentación y CSV sin nombre (incluye código de participante). Las respuestas se guardan dentro del perfil existente; los respaldos V11 siguen incluyendo este perfil. No modifica el criterio de desbloqueo de los casos. La investigación penal queda abierta. Se añaden metadatos de documentos en 002–005 y se presenta el mensaje 004/09 en forma de chat a partir de su texto original. No contiene grabaciones nuevas ni evaluación psicométrica validada.
