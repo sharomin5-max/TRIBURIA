@@ -91,3 +91,7 @@ Cinco expedientes disponibles por orden de cierre. HSP-05 aborda presupuesto, de
 
 ## V10 — Archivo fotográfico y tablero ampliado
 20 retratos ficticios nuevos y 4 portadas de referencia recortadas de arte conceptual. Casos 002–005 con tablero arrastrable, hilos según relaciones, selección de dos piezas, persistencia de posiciones. Se mantienen las claves de almacenamiento, el esquema de respaldos y las reglas de desbloqueo. Las imágenes no constituyen pruebas adicionales ni alteran el resultado. No se incluyen videos nuevos ni grabaciones humanas.
+
+
+## V11 — Archivo sonoro
+22 llamadas y 7 lecturas de testimonios en MP3 con voz sintética. Sin nuevas evidencias ni cambios de guardado. Se corrige un chat del caso 004 que reproducía información del 003.
