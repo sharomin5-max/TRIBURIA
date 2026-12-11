@@ -102,3 +102,9 @@ Archivo final accesible desde Expedientes tras presentar los cinco informes, o d
 
 ## V13 — Prueba piloto y acabado documental
 Conserva claves de partidas. Nueva página piloto.html, participación voluntaria de adultos, cuatro preguntas antes/después, valoración de experiencia y CSV individual. No transmite datos ni reemplaza el diagnóstico de la temporada. No subir los CSV a GitHub. production.js contiene una lista de archivos opcionales que se activa al añadir grabaciones dramatizadas reales. Por defecto mantiene medios V11. El estilo de EV-06 y EV-11 se mejora sin cambiar la fuente de los hechos.
+
+## V14 — Investigación de campo fotográfica
+- Expediente 001: cuatro zonas, visor, ampliación, captura virtual o recepción desde Sebastián Ríos, notas y archivo complementario CF-001 a CF-004.
+- Fotos disponibles en Evidencias, Cronología y Conexiones. Los 20 documentos y la evaluación no cambian. Estado `fieldwork14` dentro de la partida existente (respaldo incluido). No requiere permisos de cámara ni servicios externos.
+- Fotografías de escenas ficticias; no usar como prueba real ni leer cantidades de las imágenes generadas. Expedientes 002–005 conservan su funcionamiento previo. Las voces existentes son sintéticas.
+- Instalación: copiar el contenido de TRIBURIA_WEB sobre la carpeta del repositorio existente, conservar .git, aceptar reemplazos, git add . / git commit / git push. No borrar datos del navegador.
