@@ -108,3 +108,6 @@ Conserva claves de partidas. Nueva página piloto.html, participación voluntari
 - Fotos disponibles en Evidencias, Cronología y Conexiones. Los 20 documentos y la evaluación no cambian. Estado `fieldwork14` dentro de la partida existente (respaldo incluido). No requiere permisos de cámara ni servicios externos.
 - Fotografías de escenas ficticias; no usar como prueba real ni leer cantidades de las imágenes generadas. Expedientes 002–005 conservan su funcionamiento previo. Las voces existentes son sintéticas.
 - Instalación: copiar el contenido de TRIBURIA_WEB sobre la carpeta del repositorio existente, conservar .git, aceptar reemplazos, git add . / git commit / git push. No borrar datos del navegador.
+
+## V15 — Investigación fotográfica completa
+Los casos 002–005 añaden tres zonas cada uno, con captura virtual, remisión por Sebastián, notas, galería, cronología y tablero. En 003–005 se requiere obtener el acta 14. Las fotos son recreaciones complementarias, no modifican las 20 evidencias ni el informe. Se guardan dentro del estado existente de cada caso, incluido en el respaldo JSON. El audio de Alma se conserva. No se incorporan nuevas voces humanas.
