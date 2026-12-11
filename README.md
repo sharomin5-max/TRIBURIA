@@ -98,3 +98,7 @@ Cinco expedientes disponibles por orden de cierre. HSP-05 aborda presupuesto, de
 
 ## V12 — Cierre de temporada
 Archivo final accesible desde Expedientes tras presentar los cinco informes, o desde el informe 005. Síntesis de los hallazgos, métricas por expediente, seis situaciones de aplicación con retroalimentación y CSV sin nombre (incluye código de participante). Las respuestas se guardan dentro del perfil existente; los respaldos V11 siguen incluyendo este perfil. No modifica el criterio de desbloqueo de los casos. La investigación penal queda abierta. Se añaden metadatos de documentos en 002–005 y se presenta el mensaje 004/09 en forma de chat a partir de su texto original. No contiene grabaciones nuevas ni evaluación psicométrica validada.
+
+
+## V13 — Prueba piloto y acabado documental
+Conserva claves de partidas. Nueva página piloto.html, participación voluntaria de adultos, cuatro preguntas antes/después, valoración de experiencia y CSV individual. No transmite datos ni reemplaza el diagnóstico de la temporada. No subir los CSV a GitHub. production.js contiene una lista de archivos opcionales que se activa al añadir grabaciones dramatizadas reales. Por defecto mantiene medios V11. El estilo de EV-06 y EV-11 se mejora sin cambiar la fuente de los hechos.
