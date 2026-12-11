@@ -1,6 +1,6 @@
 'use strict';
 (()=>{
-const allowed=k=>k===KEY||k===PROFILE_KEY||/^triburia-investigacion-v1-00[234]-TR-[0-9]{5}$/.test(k);
+const allowed=k=>k===KEY||k===PROFILE_KEY||/^triburia-investigacion-v1-00[2345]-TR-[0-9]{5}$/.test(k);
 const obj=v=>v!==null&&typeof v==='object'&&!Array.isArray(v);
 const validProfile=(v,code)=>obj(v)&&/^TR-\d{5}$/.test(v.code)&&(!code||v.code===code)&&typeof v.name==='string'&&['unlocked','read','pre','post','links','log'].every(k=>Array.isArray(v[k]))&&['answered','report','requests'].every(k=>obj(v[k]));
 function snapshot(){const data={};for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(allowed(k))data[k]=JSON.parse(localStorage.getItem(k));}return {format:'TRIBURIA-partidas',version:1,created:new Date().toISOString(),data};}

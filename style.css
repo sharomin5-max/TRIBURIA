@@ -35,3 +35,6 @@ body{background:radial-gradient(ellipse at 82% 4%,#32202366,transparent 46%),#09
 
 /* V8: archivo de custodia */
 .c4-hero{min-height:310px;background:radial-gradient(ellipse at 85% 20%,#4b2529,transparent 55%),repeating-linear-gradient(135deg,#ffffff04 0 1px,transparent 1px 30px),#151316;border:1px solid #634047}.v8-case{background:linear-gradient(130deg,#301d23,#171517)}
+
+/* V9: proyecto sanitario */
+.c5-hero{min-height:310px;background:radial-gradient(ellipse at 85% 20%,#393b35,transparent 55%),repeating-linear-gradient(135deg,#ffffff04 0 1px,transparent 1px 30px),#151316;border:1px solid #63564c}.v9-case{background:linear-gradient(130deg,#302728,#171517)}

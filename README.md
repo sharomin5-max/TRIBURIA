@@ -85,3 +85,6 @@ El proyecto incluye las imágenes originales y los dos medios. Copiar el conteni
 
 ## V8 — El precio del silencio
 Expediente 004 tras cierre de 003. 20 evidencias, 6 entrevistados, 4 solicitudes, 4 llamadas, laboratorio, informe y evaluación. Guardado independiente incluido en respaldo. No incluye nuevos retratos o clips; trabajo de campo documental. Conservar assets y casos anteriores.
+
+## V9 — El hospital que nunca llegó
+Cinco expedientes disponibles por orden de cierre. HSP-05 aborda presupuesto, desembolsos, anticipo, ejecución, transparencia y cumplimiento voluntario. Guardado local independiente 005 y respaldo compatible con V8. La resolución económica no determina autoría penal. Los documentos son ficticios.
