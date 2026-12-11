@@ -88,3 +88,6 @@ Expediente 004 tras cierre de 003. 20 evidencias, 6 entrevistados, 4 solicitudes
 
 ## V9 — El hospital que nunca llegó
 Cinco expedientes disponibles por orden de cierre. HSP-05 aborda presupuesto, desembolsos, anticipo, ejecución, transparencia y cumplimiento voluntario. Guardado local independiente 005 y respaldo compatible con V8. La resolución económica no determina autoría penal. Los documentos son ficticios.
+
+## V10 — Archivo fotográfico y tablero ampliado
+20 retratos ficticios nuevos y 4 portadas de referencia recortadas de arte conceptual. Casos 002–005 con tablero arrastrable, hilos según relaciones, selección de dos piezas, persistencia de posiciones. Se mantienen las claves de almacenamiento, el esquema de respaldos y las reglas de desbloqueo. Las imágenes no constituyen pruebas adicionales ni alteran el resultado. No se incluyen videos nuevos ni grabaciones humanas.
